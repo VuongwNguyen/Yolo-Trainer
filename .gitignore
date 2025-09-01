@@ -1,0 +1,28 @@
+# Ignore Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Ignore virtual environment
+.venv/
+venv/
+ENV/
+env/
+
+# Ignore Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Ignore dataset outputs
+runs/
+*.pt
+
+# Ignore OS generated files
+.DS_Store
+Thumbs.db

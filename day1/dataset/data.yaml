@@ -1,0 +1,6 @@
+train: images/train
+val: images/val
+test: images/test
+
+nc: 1   # số lượng class
+names: ['pool_table']   # tên class
